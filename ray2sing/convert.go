@@ -33,6 +33,7 @@ var configTypes = map[string]ParserFunc{
 	"ssconf://":  BeepassSingbox,
 	"direct://":  DirectSingbox,
 	"socks://":   SocksSingbox,
+	"olcrtc://":  OlcrtcSingbox,
 	"phttp://":   HttpSingbox,
 	"phttps://":  HttpsSingbox,
 	"http://":    HttpSingbox,
